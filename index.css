@@ -1,0 +1,457 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI,
+    Roboto, Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid #696e79;
+}
+
+img {
+    width: 53px;
+    height: 45px;
+}
+.nav_bar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    min-width: 500px;
+}
+.nav_bar a {
+     color: black;
+     letter-spacing: 0.3px; 
+     font-size: 14px ;
+     font-weight: 700;
+     text-transform: uppercase;
+     text-decoration: none;
+     padding: 28px 0;
+     border-bottom: 4px solid white;
+}
+.nav_bar a.men:hover { border-bottom: 4px solid rgb(26, 145, 184); }
+.nav_bar a.women:hover { border-bottom: 4px solid rgb(225, 50, 158); }
+.nav_bar a.kids:hover { border-bottom: 4px solid rgb(221, 149, 14); }
+.nav_bar a.home:hover { border-bottom: 4px solid green; }
+.nav_bar a.beauty:hover { border-bottom: 4px solid rgb(235, 232, 58); }
+.nav_bar a.genz:hover { border-bottom: 4px solid rgb(43, 13, 190); }
+.nav_bar a.studio:hover { border-bottom: 4px solid rgb(204, 76, 236); }
+nav a sup {
+    font-size: 10px;
+    color: #ff3f6c;
+}
+.logo {
+    margin-left: 4%;
+}
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 20
+}
+.search_bar {
+    width: 400px;
+    height: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.search_icon {
+    height: 20px;
+    width: 20px;
+    box-sizing: content-box;
+    padding: 10px;
+    background-color: #e6e6e7;
+    color: #282c3f;
+    font-weight: 300;
+    border-radius: 4px 0px 0px 4px;
+}
+
+.search_input {
+    background-color: #e6e6e7;
+    color: #414245;
+    flex-grow: 1;
+    height: 40px;
+    border: 0;
+    border-radius: 0px 4px 4px 0px;
+}
+.action {
+    margin-right: 4%;
+    display: flex;  
+    min-width: 200px ;
+    justify-content: space-evenly
+}
+.action_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+/* Main Section */
+.banner_container {
+    margin: 40px 0;
+}
+.banner {
+    height: 400px;
+    width: 100%;
+}
+/* .category_heading {
+    height: 40px;
+    text-transform: uppercase;
+    color: #3e4152;
+    letter-spacing: .15em;
+    font-size: 1.15em;
+    margin: 50px 0px 10px 30px;
+    max-height: 5em;
+    font-weight: 700;
+} */
+.items {
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: space-evenly; */
+}
+.offer {
+    width: 251px;
+    height: 330px;
+}
+.category {
+    width: 200px;
+    height: 280px;
+    margin: 0px 40px 40px 0px;
+}
+.cate {
+     display: flex;
+    flex-wrap: wrap;
+    margin-left: 60px;
+    margin-right: 0px;
+}
+/* Footer Section */
+.footer_container {
+    padding: 30px 30px 30px 0px;
+    background: #FAFBFC;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.footer_column {
+    display: flex;
+    flex-direction: column;
+}
+.footer_column a {
+    text-decoration: none;
+    font-size: 15px;
+    display: block;
+    color: #696b79;
+    padding-bottom: 5px;
+}
+.footer_column h3 {
+    color: #282c3f;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+.copyright {
+    color: #94969f;
+    text-align: end;
+    padding: 15px;
+}
+/* Men Section */
+.allm {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.brands {
+    width: 300px;
+    height: 550px;
+    margin: 15px;
+    border-radius: 20px 20px;
+}
+.heading {
+     height: 40px;
+    text-transform: uppercase;
+    color: #3e4152;
+    letter-spacing: 0.1em;
+    font-size: 1.90em;
+    margin: 60px 0px 40px 30px;
+    max-height: 5em;
+    font-weight: 650;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.cato {
+    width: 220px;
+    height: 250px;
+    margin: 5px;
+    border-radius: 20px 20px;
+}
+.top {
+    width: 255px;
+    height: 370px;
+    margin: 5px;
+    border-radius: 20px 20px;
+}
+.mluxe {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.myntra_luxe {
+    width: 210px;
+    height: 275px;
+    margin: 5px 5px;
+}
+.others {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-left: 20px;
+    margin-right: 20px;
+} 
+.other {
+    width: 241px;
+    height: 330px;
+    margin: 20px;
+}
+/* WOMEN SECTION */
+.allw {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-left: 28px;
+    margin-right: 28px;
+}
+.brandsw {
+    width: 290px;
+    height: 500px;
+    margin: 0;
+}
+.categoriesw {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+.catow {
+    width: 220px;
+    height: 255px;
+    margin: 5px;
+}
+.topw {
+    width: 280px;
+    height: 450px;
+}
+.othersw {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.otherw {
+    width: 260px;
+    height: 340px;
+    margin: 5px;
+}
+/* KIDS SECTION */
+.fav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.favk {
+    width: 150px;
+    height: 150px;
+    margin: 0;
+}
+.picks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.picksk {
+     width: 132px;
+    height: 110px;
+    margin: 0;
+}
+.iconic {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.iconick {
+     width: 302px;
+    height: 350px;
+    margin: 0;
+}
+.essential {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.essentialk {
+    width: 270px;
+    height: 370px;
+    margin: 0;
+}
+.more {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.morek {
+    width: 750px;
+    height: 780px;
+    margin: 0;
+}
+.space {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.spacek {
+    width: 750px;
+    height: 660px;
+    margin: 0;
+}
+.budget {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.budgetk {
+    width: 220px;
+    height: 220px;
+    margin: 0;
+}
+.more_brands {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.more_brandsk {
+    width: 220px;
+    height: 220px;
+    margin: 0;
+}
+/* HOME SECTION */
+.join {
+    display: flex;
+    flex-wrap: wrap;
+}
+.decor {
+    background-color: #ffffff;
+    width: 74%;
+    height: 1380px;
+}
+.furniture {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 50px;
+    overflow: hidden;
+}
+.fur{
+    width: 510px;
+    height: 350px;
+    margin: 30px 5px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    /* overflow: hidden; */
+}
+.fur:hover {
+    transform: scale(1.04);
+}
+#side {
+    width: 26%;
+    height: 1380px;
+    background-color: rgb(255, 255, 255);
+    padding-left: 10px;
+}
+.side_links {
+    color: #434448;
+    text-decoration: none;
+    font-size: 14px;
+}
+.inspired {
+    width: 100%;
+    height: 200px;
+}
+.photo {
+    overflow: hidden;
+}
+.sqr {
+    width: 33%;
+    margin: 0;
+    padding: 0;
+    height: 480px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.sqr:hover {
+    transform: scale(1.04);
+}
+#featured_brands_heading {
+    font-size: 45px;
+    margin-top: 100px;
+    margin-left: 70px;
+    font-weight: 500;
+}
+.featured_brands {
+    margin-top: 30px;
+    overflow: hidden;
+}
+.featured_brands_photos {
+    width: 260px;
+    height: 170px;
+    margin-left: 35px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.featured_brands_photos:hover {
+    transform: scale(1.06);
+}
+/* STUDIO SECTION */
+#reels {
+    width: 360px;
+    height: 2000px;
+    background-color: rgb(255, 255, 255);  
+    margin-top: 30px;
+}
+.reele {
+    width: 360px;
+    height: 750px;
+}
+#banner_niche_wala {
+    width: 100%;
+    height: 150px;
+}
+.genzphotoblock {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 44px;
+    margin-right: 44px;
+}
+.genz_photos {
+    width: 258px;
+    height: 350px;
+    margin: 13px;
+}
